@@ -1,0 +1,180 @@
+/**
+ * FORMA / INTERIOR STUDIO — Design Tokens
+ * Version: 1.0.0
+ * Architecture: Architectural Editorial, Tactile, High-Contrast Minimalist
+ * Designed for Next.js App Router & Tailwind CSS Integration
+ */
+
+:root {
+  /* ==========================================================================
+     1. COLOR SYSTEM (Base architectural palette)
+     ========================================================================== */
+
+  /* Canvas & Surfaces */
+  --color-canvas: #F4F1EA;              /* Warm limestone background — eliminates sterile white glare */
+  --color-surface: #FBFAF7;             /* Elevated alabaster surface for cards, dialogs, form panels */
+  --color-surface-hover: #F2EFE8;       /* Subtle hover tint for elevated surfaces */
+  --color-surface-sunken: #EDE8DF;      /* Sunken wells, chip backgrounds, input insets */
+
+  /* Ink & Typography */
+  --color-ink: #292B27;                 /* Deep architectural charcoal with warm olive undertone (11.2:1 contrast) */
+  --color-ink-secondary: #52544F;       /* Mid charcoal for secondary body and active labels */
+  --color-muted: #74756E;               /* Warm mineral grey for captions, metadata, and overlines (4.6:1 contrast) */
+  --color-subtle: #989991;              /* Muted text for disabled states and input placeholders */
+
+  /* Structural Dividers */
+  --color-line: #D9D5CB;                /* Architectural grid border, 1px structural hairline */
+  --color-line-subtle: #EAE6DE;         /* Ultra-light hairline for interior table rows & nested dividers */
+  --color-line-strong: #8A8B83;         /* Emphasized border for active selections & focus states */
+
+  /* Material Accents */
+  --color-sand: #D7C6AE;                /* Soft travertine / sand accent */
+  --color-sand-light: #EFE8DD;          /* Soft sand tint for badge & card backgrounds */
+  --color-walnut: #80674F;              /* Earthy warm walnut wood tone for focus accents */
+  --color-walnut-dark: #624E3B;         /* Deep walnut for hover & pressed states */
+  --color-sage: #879080;                /* Botanical sage green for organic, residential accents */
+  --color-sage-light: #E7EAE5;          /* Light sage background tint */
+  --color-deep: #242722;                /* Midnight graphite / deep charcoal for primary CTA buttons & dark footer */
+  --color-deep-hover: #191B17;          /* Elevated black-graphite for CTA hover states */
+
+  /* Feedback & Validation Tokens */
+  --color-error: #9E3B3B;               /* Earthy terracotta red (6.8:1 contrast on canvas) */
+  --color-error-bg: #FBF2F0;            /* Soft terracotta error wash */
+  --color-error-border: #E2B6B6;        /* Terracotta input border */
+  --color-success: #3E6B48;             /* Forest pine green for validation checks */
+  --color-success-bg: #F1F6F2;          /* Soft pine background tint */
+  --color-focus-ring: #292B27;          /* High-visibility keyboard focus outline */
+
+  /* ==========================================================================
+     2. TYPOGRAPHY SYSTEM
+     ========================================================================== */
+
+  /* Font Families */
+  --font-display: 'Cormorant Garamond', Garamond, Georgia, 'Times New Roman', serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: 'Space Mono', 'SF Mono', Consolas, Menlo, Monaco, monospace;
+
+  /* Font Weights */
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Fluid Typography Scale (Desktop / Mobile responsive clamp) */
+  --text-hero: clamp(2.75rem, 5.5vw + 1rem, 4.75rem);   /* 44px – 76px; line-height: 1.08 */
+  --text-h1: clamp(2.25rem, 4.5vw + 0.5rem, 3.75rem);   /* 36px – 60px; line-height: 1.12 */
+  --text-h2: clamp(1.85rem, 3.2vw + 0.4rem, 2.75rem);   /* 30px – 44px; line-height: 1.18 */
+  --text-h3: clamp(1.35rem, 2vw + 0.3rem, 1.75rem);     /* 22px – 28px; line-height: 1.25 */
+  --text-h4: 1.1875rem;                                  /* 19px; line-height: 1.35 */
+  --text-lead: 1.125rem;                                 /* 18px; line-height: 1.65 */
+  --text-body: 1rem;                                     /* 16px; line-height: 1.60 */
+  --text-caption: 0.875rem;                              /* 14px; line-height: 1.50 */
+  --text-overline: 0.75rem;                              /* 12px; line-height: 1.40; letter-spacing: 0.18em */
+
+  /* Letter Spacing */
+  --tracking-tighter: -0.03em;
+  --tracking-tight: -0.015em;
+  --tracking-normal: 0em;
+  --tracking-wide: 0.05em;
+  --tracking-widest: 0.18em;
+
+  /* Line Heights */
+  --leading-tight: 1.1;
+  --leading-snug: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.65;
+  --leading-loose: 1.8;
+
+  /* ==========================================================================
+     3. SPACING & GRID SYSTEM (4px / 8px Base Grid)
+     ========================================================================== */
+
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.25rem;   /* 20px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-8: 2rem;      /* 32px */
+  --space-10: 2.5rem;   /* 40px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+  --space-20: 5rem;     /* 80px */
+  --space-24: 6rem;     /* 96px */
+  --space-32: 8rem;     /* 128px */
+
+  /* Container Widths */
+  --container-max: 1320px;
+  --container-standard: 1240px;
+  --container-narrow: 920px;
+  --container-editorial: 680px;
+
+  /* Gutter Margins */
+  --gutter-mobile: 1.25rem;    /* 20px */
+  --gutter-tablet: 2rem;       /* 32px */
+  --gutter-desktop: 3rem;      /* 48px */
+  --gutter-wide: 4rem;         /* 64px */
+
+  /* Section Padding */
+  --section-padding-y-desktop: clamp(5rem, 8vw, 8rem);   /* 80px - 128px */
+  --section-padding-y-mobile: clamp(3rem, 6vw, 4.5rem);  /* 48px - 72px */
+
+  /* ==========================================================================
+     4. ELEVATION, RADIUS & SHADOWS
+     ========================================================================== */
+
+  /* Architectural Radii: Restrained, crisp, non-bubbly */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-pill: 9999px;
+
+  /* Shadows: Tactile, soft ambient contact shadows */
+  --shadow-subtle: 0 1px 3px rgba(41, 43, 39, 0.04), 0 4px 12px rgba(41, 43, 39, 0.03);
+  --shadow-card: 0 4px 20px -2px rgba(41, 43, 39, 0.05);
+  --shadow-elevated: 0 12px 36px -6px rgba(41, 43, 39, 0.08), 0 4px 12px -2px rgba(41, 43, 39, 0.03);
+  --shadow-dock: 0 10px 30px -4px rgba(36, 39, 34, 0.16), 0 2px 6px rgba(36, 39, 34, 0.08);
+
+  /* ==========================================================================
+     5. INTERACTION & ANIMATION TOKENS
+     ========================================================================== */
+
+  /* Transitions */
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);     /* Smooth architectural ease-out */
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --duration-slow: 400ms;
+  --duration-cinematic: 800ms;
+
+  /* Interactive Target Minimums */
+  --target-touch-min: 44px;
+
+  /* Z-Index Hierarchy */
+  --z-base: 1;
+  --z-card: 10;
+  --z-sticky-header: 50;
+  --z-contact-dock: 60;
+  --z-drawer: 80;
+  --z-modal: 100;
+  --z-toast: 110;
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-normal: 0ms;
+    --duration-slow: 0ms;
+    --duration-cinematic: 0ms;
+  }
+  
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,13 @@
+Individual files
+File	Purpose
+README.md	                                Start here
+antigravity-master-prompt.md	Main AI build instructions
+tech-stack.md	                                Technologies and libraries
+ui.md	                                        Design system and styling
+pages-and-sections.md	                Complete website structure
+interactions.md	                        Interactive functionality
+architecture.md	                        React folder structure
+content-and-assets.md	                Text, images and assets
+quality-seo-accessibility.md	        SEO, accessibility and performance
+implementation-roadmap.md	Development stages
+acceptance-checklist.md	                Testing and completion checklist
