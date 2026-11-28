@@ -27,7 +27,7 @@ export function FAQ() {
   return (
     <section id="faq" className="py-16 sm:py-24 border-b border-[#D9D5CB]">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 space-y-12">
-        
+
         {/* Header */}
         <div className="max-w-3xl space-y-3 border-b border-[#D9D5CB] pb-8">
           <span className="font-mono-tech text-xs tracking-widest text-[#80674F] uppercase font-semibold">

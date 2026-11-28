@@ -77,11 +77,10 @@ export function MobileNavigation({
               key={item.href}
               href={item.href}
               onClick={onClose}
-              className={`flex items-center justify-between py-3 border-b border-[#EAE6DE] text-lg font-serif-editorial transition-colors ${
-                isActive
-                  ? "text-[#292B27] font-semibold pl-2 border-l-2 border-l-[#80674F]"
-                  : "text-[#52544F] hover:text-[#292B27]"
-              }`}
+              className={`flex items-center justify-between py-3 border-b border-[#EAE6DE] text-lg font-serif-editorial transition-colors ${isActive
+                ? "text-[#292B27] font-semibold pl-2 border-l-2 border-l-[#80674F]"
+                : "text-[#52544F] hover:text-[#292B27]"
+                }`}
             >
               <div className="flex items-center gap-3">
                 <span className="font-mono-tech text-xs text-[#80674F]">

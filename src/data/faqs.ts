@@ -1,3 +1,5 @@
+import { siteConfig } from "@/config/site";
+
 export interface FAQItem {
   id: string;
   question: string;
@@ -8,7 +10,7 @@ export const homeFAQs: FAQItem[] = [
   {
     id: "faq-location",
     question: "Where is the studio located?",
-    answer: "Our design studio is based in [CITY]. Because our principals and site architects are frequently on active project sites, all studio visits and material archive reviews should be arranged in advance through our consultation calendar.",
+    answer: `Our design studio is based in ${siteConfig.city}. Because our principals and site architects are frequently on active project sites, all studio visits and material archive reviews should be arranged in advance through our consultation calendar.`,
   },
   {
     id: "faq-single-room",

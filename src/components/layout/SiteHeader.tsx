@@ -29,14 +29,13 @@ export function SiteHeader() {
   return (
     <>
       <header
-        className={`sticky top-0 z-50 transition-all duration-300 ${
-          isScrolled
-            ? "bg-[#F4F1EA]/95 backdrop-blur-md border-b border-[#D9D5CB] shadow-subtle py-3.5"
-            : "bg-[#F4F1EA]/80 backdrop-blur-sm border-b border-[#D9D5CB]/60 py-5"
-        }`}
+        className={`sticky top-0 z-50 transition-all duration-300 ${isScrolled
+          ? "bg-[#F4F1EA]/95 backdrop-blur-md border-b border-[#D9D5CB] shadow-subtle py-3.5"
+          : "bg-[#F4F1EA]/80 backdrop-blur-sm border-b border-[#D9D5CB]/60 py-5"
+          }`}
       >
         <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 flex items-center justify-between">
-          
+
           {/* Studio Brand Wordmark */}
           <Link
             href="/"
@@ -62,9 +61,8 @@ export function SiteHeader() {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`relative py-1 transition-colors hover:text-[#292B27] ${
-                    isActive ? "text-[#292B27] font-semibold" : ""
-                  }`}
+                  className={`relative py-1 transition-colors hover:text-[#292B27] ${isActive ? "text-[#292B27] font-semibold" : ""
+                    }`}
                 >
                   {item.label}
                   {isActive && (

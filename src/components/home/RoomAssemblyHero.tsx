@@ -220,9 +220,8 @@ export function RoomAssemblyHero() {
           ].map((stage, idx) => (
             <div
               key={stage.src}
-              className={`absolute inset-0 transition-opacity duration-700 ease-editorial ${
-                activeStageIndex === idx ? "opacity-100" : "opacity-0 pointer-events-none"
-              }`}
+              className={`absolute inset-0 transition-opacity duration-700 ease-editorial ${activeStageIndex === idx ? "opacity-100" : "opacity-0 pointer-events-none"
+                }`}
             >
               <img
                 src={stage.src}
@@ -319,11 +318,10 @@ export function RoomAssemblyHero() {
                         setActiveStageIndex(idx);
                         setIsPlaying(false);
                       }}
-                      className={`px-3 py-1.5 text-xs font-mono-tech rounded-xs transition-all focus:outline-none focus:ring-1 focus:ring-white ${
-                        isActive
-                          ? "bg-[#F4F1EA] text-[#242722] font-bold shadow-sm ring-1 ring-white"
-                          : "bg-white/10 hover:bg-white/20 text-white/80 border border-white/10"
-                      }`}
+                      className={`px-3 py-1.5 text-xs font-mono-tech rounded-xs transition-all focus:outline-none focus:ring-1 focus:ring-white ${isActive
+                        ? "bg-[#F4F1EA] text-[#242722] font-bold shadow-sm ring-1 ring-white"
+                        : "bg-white/10 hover:bg-white/20 text-white/80 border border-white/10"
+                        }`}
                       aria-pressed={isActive}
                       aria-label={`View stage ${stage.id}: ${stage.name}`}
                     >

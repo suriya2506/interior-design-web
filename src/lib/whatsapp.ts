@@ -18,7 +18,7 @@ export function formatProjectBriefText(data: ProjectBriefData): string {
     `*FORMA Studio — Project Brief Enquiry*`,
     `----------------------------------------`,
     `*Property Type:* ${data.propertyType || "Not specified"}`,
-    `*Location/Neighbourhood:* ${data.location || "[CITY]"}`,
+    `*Location/Neighbourhood:* ${data.location || siteConfig.city}`,
     `*Rooms & Scope:* ${data.rooms.length > 0 ? data.rooms.join(", ") : "General consultation"}`,
     `*Budget Range:* ${data.budget || "To be discussed"}`,
     `*Preferred Timeline:* ${data.timeline || "Flexible"}`,
@@ -41,7 +41,7 @@ export function formatProjectBriefText(data: ProjectBriefData): string {
  */
 export function generateWhatsAppLink(data: ProjectBriefData): string | null {
   const rawNumber = siteConfig.whatsappNumber?.replace(/\D/g, "");
-  
+
   if (!rawNumber || rawNumber.length < 10) {
     return null; // Safe fallback: do not create fake or broken links
   }

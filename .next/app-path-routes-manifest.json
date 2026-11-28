@@ -1,0 +1,16 @@
+{
+  "/api/enquiry/route": "/api/enquiry",
+  "/_not-found/page": "/_not-found",
+  "/robots.txt/route": "/robots.txt",
+  "/sitemap.xml/route": "/sitemap.xml",
+  "/gallery/page": "/gallery",
+  "/page": "/",
+  "/process/page": "/process",
+  "/journal/page": "/journal",
+  "/journal/[slug]/page": "/journal/[slug]",
+  "/contact/page": "/contact",
+  "/services/page": "/services",
+  "/studio/page": "/studio",
+  "/services/[slug]/page": "/services/[slug]",
+  "/projects/[slug]/page": "/projects/[slug]"
+}

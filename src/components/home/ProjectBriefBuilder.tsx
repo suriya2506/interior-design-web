@@ -138,7 +138,7 @@ export function ProjectBriefBuilder({
   return (
     <section id="brief-builder" className="py-16 sm:py-24 border-b border-[#D9D5CB]">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 space-y-12">
-        
+
         {/* Header */}
         <div className="max-w-3xl space-y-3 border-b border-[#D9D5CB] pb-8">
           <span className="font-mono-tech text-xs tracking-widest text-[#80674F] uppercase font-semibold">
@@ -155,7 +155,7 @@ export function ProjectBriefBuilder({
         {/* Builder Form Card */}
         <div className="bg-[#FBFAF7] border border-[#D9D5CB] p-6 sm:p-12 rounded-xs shadow-card">
           <form onSubmit={handleReview} className="space-y-8" noValidate>
-            
+
             {/* 1. Property Type (Single Select) */}
             <div className="space-y-3">
               <label className="block text-xs font-mono-tech uppercase tracking-wider text-[#292B27] font-semibold">
@@ -170,11 +170,10 @@ export function ProjectBriefBuilder({
                       setPropertyType(type);
                       if (errors.propertyType) setErrors((prev) => ({ ...prev, propertyType: "" }));
                     }}
-                    className={`px-4 py-2.5 text-xs font-mono-tech rounded-xs border transition-all ${
-                      propertyType === type
-                        ? "bg-[#242722] text-[#F4F1EA] border-[#242722] font-semibold shadow-sm"
-                        : "bg-[#FBFAF7] text-[#52544F] border-[#D9D5CB] hover:bg-[#F2EFE8]"
-                    }`}
+                    className={`px-4 py-2.5 text-xs font-mono-tech rounded-xs border transition-all ${propertyType === type
+                      ? "bg-[#242722] text-[#F4F1EA] border-[#242722] font-semibold shadow-sm"
+                      : "bg-[#FBFAF7] text-[#52544F] border-[#D9D5CB] hover:bg-[#F2EFE8]"
+                      }`}
                     role="radio"
                     aria-checked={propertyType === type}
                   >
@@ -204,9 +203,8 @@ export function ProjectBriefBuilder({
                   setLocation(e.target.value);
                   if (errors.location) setErrors((prev) => ({ ...prev, location: "" }));
                 }}
-                className={`w-full max-w-lg px-4 py-3 bg-[#F4F1EA] border text-sm text-[#292B27] rounded-xs focus:outline-none focus:border-[#292B27] focus:ring-1 focus:ring-[#292B27] ${
-                  errors.location ? "border-[#9E3B3B]" : "border-[#D9D5CB]"
-                }`}
+                className={`w-full max-w-lg px-4 py-3 bg-[#F4F1EA] border text-sm text-[#292B27] rounded-xs focus:outline-none focus:border-[#292B27] focus:ring-1 focus:ring-[#292B27] ${errors.location ? "border-[#9E3B3B]" : "border-[#D9D5CB]"
+                  }`}
                 aria-required="true"
                 aria-invalid={!!errors.location}
               />
@@ -236,11 +234,10 @@ export function ProjectBriefBuilder({
                       key={room}
                       type="button"
                       onClick={() => toggleRoom(room)}
-                      className={`px-4 py-2.5 text-xs font-mono-tech rounded-xs border transition-all flex items-center gap-2 ${
-                        isChecked
-                          ? "bg-[#80674F] text-[#F4F1EA] border-[#80674F] font-semibold shadow-sm"
-                          : "bg-[#FBFAF7] text-[#52544F] border-[#D9D5CB] hover:bg-[#F2EFE8]"
-                      }`}
+                      className={`px-4 py-2.5 text-xs font-mono-tech rounded-xs border transition-all flex items-center gap-2 ${isChecked
+                        ? "bg-[#80674F] text-[#F4F1EA] border-[#80674F] font-semibold shadow-sm"
+                        : "bg-[#FBFAF7] text-[#52544F] border-[#D9D5CB] hover:bg-[#F2EFE8]"
+                        }`}
                       aria-pressed={isChecked}
                     >
                       {isChecked && <Check className="w-3.5 h-3.5 text-[#F4F1EA]" />}

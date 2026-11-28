@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <div className="py-12 sm:py-20 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 space-y-16">
-      
+
       {/* Header */}
       <div className="max-w-3xl space-y-4">
         <span className="font-mono-tech text-xs tracking-widest text-[#80674F] uppercase font-semibold">
@@ -25,7 +25,7 @@ export default function ContactPage() {
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-        
+
         {/* Contact Info & Studio Policy */}
         <div className="lg:col-span-5 space-y-8 bg-[#FBFAF7] border border-[#D9D5CB] p-8 sm:p-10 rounded-xs shadow-subtle">
           <div className="space-y-4">

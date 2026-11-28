@@ -8,7 +8,7 @@ export function CaseStudyStory() {
   return (
     <section className="py-16 sm:py-24 border-b border-[#D9D5CB]">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 space-y-12">
-        
+
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-[#D9D5CB] pb-8">
           <div className="max-w-3xl space-y-3">
@@ -41,7 +41,7 @@ export function CaseStudyStory() {
         {/* Feature Visual Frame */}
         <div className="relative w-full h-80 sm:h-96 lg:h-[460px] bg-[#EAE6DE] rounded-xs border border-[#D9D5CB] overflow-hidden flex items-center justify-center shadow-card">
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent z-0"></div>
-          
+
           <img
             src="/images/projects/light-wells-1.jpg"
             alt="The Light-Wells Penthouse Living Pavilion Perspective"
@@ -65,7 +65,7 @@ export function CaseStudyStory() {
 
         {/* 3-Column Narrative: The Brief, The Approach, The Details */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 pt-4">
-          
+
           {/* 01 The Brief */}
           <div className="bg-[#FBFAF7] border border-[#D9D5CB] p-6 sm:p-8 rounded-xs space-y-4 shadow-subtle flex flex-col justify-between">
             <div className="space-y-3">

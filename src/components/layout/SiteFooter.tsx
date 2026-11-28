@@ -12,10 +12,10 @@ export function SiteFooter() {
   return (
     <footer className="bg-[#242722] text-[#F4F1EA] border-t border-[#3E423B] mt-auto">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 sm:py-20">
-        
+
         {/* Main Footer Columns */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 lg:gap-8 pb-12 border-b border-white/10">
-          
+
           {/* Brand Summary */}
           <div className="lg:col-span-2 space-y-4">
             <div className="font-serif-editorial text-2xl font-medium tracking-wide">

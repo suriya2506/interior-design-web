@@ -23,7 +23,7 @@ export default function GalleryPage() {
 
   return (
     <div className="py-12 sm:py-20 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 space-y-12">
-      
+
       {/* Header */}
       <div className="max-w-3xl space-y-4">
         <span className="font-mono-tech text-xs tracking-widest text-[#80674F] uppercase font-semibold">
@@ -44,11 +44,10 @@ export default function GalleryPage() {
             key={filter}
             type="button"
             onClick={() => setActiveFilter(filter)}
-            className={`px-4 py-2 text-xs font-mono-tech rounded-xs transition-colors ${
-              activeFilter === filter
-                ? "bg-[#242722] text-[#F4F1EA] font-semibold"
-                : "bg-[#FBFAF7] border border-[#D9D5CB] text-[#74756E] hover:text-[#292B27]"
-            }`}
+            className={`px-4 py-2 text-xs font-mono-tech rounded-xs transition-colors ${activeFilter === filter
+              ? "bg-[#242722] text-[#F4F1EA] font-semibold"
+              : "bg-[#FBFAF7] border border-[#D9D5CB] text-[#74756E] hover:text-[#292B27]"
+              }`}
           >
             {filter}
           </button>

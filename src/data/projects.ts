@@ -1,4 +1,5 @@
 import { Project } from "@/types/content";
+import { siteConfig } from "@/config/site";
 
 export const projectsData: Project[] = [
   {
@@ -6,7 +7,7 @@ export const projectsData: Project[] = [
     title: "The Light-Wells Penthouse",
     type: "Residential",
     style: "Warm Minimal",
-    locationLabel: "[CITY]",
+    locationLabel: siteConfig.city,
     year: "2026",
     summary: "A quiet urban penthouse balancing mineral limestone plaster with bespoke walnut room dividers.",
     brief: "The client sought to transform an open 2,400 sq.ft bare concrete shell into a serene family retreat that maximized natural northern daylight while providing acoustic sanctuary from city bustle.",
@@ -25,7 +26,7 @@ export const projectsData: Project[] = [
     title: "Travertine Courtyard Villa",
     type: "Residential",
     style: "Rooted & Natural",
-    locationLabel: "[CITY]",
+    locationLabel: siteConfig.city,
     year: "2026",
     summary: "Ground-level garden residence centered around an internal bamboo courtyard and terracotta paving.",
     brief: "To establish a seamless threshold between indoor living rooms and an enclosed tropical garden courtyard.",
@@ -43,7 +44,7 @@ export const projectsData: Project[] = [
     title: "Atelier Workspaces & Gallery",
     type: "Commercial",
     style: "Modern Contrast",
-    locationLabel: "[CITY]",
+    locationLabel: siteConfig.city,
     year: "2026",
     summary: "A multidisciplinary creative agency office featuring acoustic glass pavilions and blackened steel details.",
     brief: "Create an open, collaborative studio floor that accommodates 40 designers while preserving private acoustically isolated consultation booths.",
@@ -61,7 +62,7 @@ export const projectsData: Project[] = [
     title: "Bespoke Joinery & Glass Screen Study",
     type: "Details & Finishes",
     style: "Warm Minimal",
-    locationLabel: "[CITY]",
+    locationLabel: siteConfig.city,
     year: "2026",
     summary: "Detailed study in light transmission, bespoke fluted glass screens, and integrated brass reveals.",
     brief: "Partition a compact master suite to separate sleeping and dressing zones without diminishing ambient light.",
