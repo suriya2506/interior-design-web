@@ -42,9 +42,11 @@ export function CaseStudyStory() {
         <div className="relative w-full h-80 sm:h-96 lg:h-[460px] bg-[#EAE6DE] rounded-xs border border-[#D9D5CB] overflow-hidden flex items-center justify-center shadow-card">
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent z-0"></div>
           
-          <div className="z-10 text-center font-mono-tech text-xs text-[#74756E] px-4">
-            [The Light-Wells Penthouse &bull; Living Pavilion Perspective]
-          </div>
+          <img
+            src="/images/projects/light-wells-1.jpg"
+            alt="The Light-Wells Penthouse Living Pavilion Perspective"
+            className="absolute inset-0 w-full h-full object-cover"
+          />
 
           <div className="absolute bottom-6 left-6 right-6 z-10 flex flex-col sm:flex-row sm:items-end justify-between gap-4 text-white">
             <div>

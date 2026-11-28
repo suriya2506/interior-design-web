@@ -27,9 +27,11 @@ export default function StudioPage() {
 
       {/* Visual Break Frame */}
       <div className="relative w-full h-72 sm:h-96 bg-[#EAE6DE] border border-[#D9D5CB] rounded-xs flex items-center justify-center">
-        <span className="font-mono-tech text-xs text-[#74756E]">
-          [Studio Workshop & Material Archive &bull; Photography Frame]
-        </span>
+        <img
+          src="/images/studio/workshop.jpg"
+          alt="Studio Workshop and Material Archive"
+          className="w-full h-full object-cover rounded-xs"
+        />
       </div>
 
       {/* Core Studio Principles */}

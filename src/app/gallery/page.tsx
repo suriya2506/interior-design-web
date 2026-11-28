@@ -66,9 +66,11 @@ export default function GalleryPage() {
             >
               {/* Image Frame Placeholder */}
               <div className="relative h-64 bg-[#EAE6DE] flex items-center justify-center p-6 border-b border-[#D9D5CB] overflow-hidden">
-                <div className="font-mono-tech text-xs text-[#74756E] text-center">
-                  [{project.title} &bull; Image Frame]
-                </div>
+                <img
+                  src={project.coverImage}
+                  alt={project.title}
+                  className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
                 {project.isIllustrative && (
                   <span className="absolute top-3 left-3 bg-[#242722] text-[#F4F1EA] font-mono-tech text-[10px] uppercase tracking-wider px-2 py-0.5 rounded-xs">
                     Illustrative Concept

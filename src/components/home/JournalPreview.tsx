@@ -40,9 +40,11 @@ export function JournalPreview() {
             >
               {/* Image Frame */}
               <div className="relative h-48 bg-[#EAE6DE] rounded-xs flex items-center justify-center border border-[#D9D5CB] overflow-hidden">
-                <span className="font-mono-tech text-xs text-[#74756E] text-center px-4">
-                  [{article.title} &bull; Image Frame]
-                </span>
+                <img
+                  src={article.coverImage}
+                  alt={article.title}
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
               </div>
 
               <div className="space-y-3 flex-1 flex flex-col justify-between">

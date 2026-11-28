@@ -59,10 +59,13 @@ export function PhilosophySection() {
                 </span>
               </div>
 
-              {/* Graphic/Architectural Mock Frame */}
-              <div className="text-center font-mono-tech text-xs text-[#74756E] z-10">
-                [Tactile European Oak & Linen Living Pavilion]
-              </div>
+              {/* Residential Interior Photography */}
+              <img
+                src="/images/services/home-interiors.jpg"
+                alt="Tactile European Oak & Linen Living Pavilion"
+                className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/30" />
 
               <div className="z-10 flex items-center justify-between text-xs font-mono-tech text-[#52544F]">
                 <span>Acoustic Quietness</span>
@@ -99,10 +102,13 @@ export function PhilosophySection() {
                 </span>
               </div>
 
-              {/* Graphic/Architectural Mock Frame */}
-              <div className="text-center font-mono-tech text-xs text-[#74756E] z-10">
-                [Acoustic Glass Partitions & Blackened Aluminium Studio]
-              </div>
+              {/* Commercial Interior Photography */}
+              <img
+                src="/images/services/glass-partitions.jpg"
+                alt="Acoustic Glass Partitions & Blackened Aluminium Studio"
+                className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/30" />
 
               <div className="z-10 flex items-center justify-between text-xs font-mono-tech text-[#52544F]">
                 <span>Acoustic Isolation</span>

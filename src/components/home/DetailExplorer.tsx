@@ -63,17 +63,12 @@ export function DetailExplorer() {
             {/* Background Texture & Architectural Gradient */}
             <div className="absolute inset-0 bg-gradient-to-tr from-[#292B27]/80 via-[#80674F]/20 to-transparent"></div>
             
-            {/* Architectural Interior Canvas Graphic */}
-            <svg
-              className="absolute inset-0 w-full h-full object-cover opacity-30"
-              xmlns="http://www.w3.org/2000/svg"
-              viewBox="0 0 800 500"
-            >
-              {/* Room perspective lines */}
-              <line x1="0" y1="120" x2="320" y2="220" stroke="#D7C6AE" strokeWidth="1" strokeDasharray="3 3" />
-              <line x1="800" y1="120" x2="480" y2="220" stroke="#D7C6AE" strokeWidth="1" strokeDasharray="3 3" />
-              <rect x="180" y="240" width="440" height="220" fill="none" stroke="#D7C6AE" strokeWidth="1" opacity="0.4" />
-            </svg>
+            {/* Architectural Interior Canvas Photography */}
+            <img
+              src="/images/projects/light-wells-1.jpg"
+              alt="Architectural room interior perspective"
+              className="absolute inset-0 w-full h-full object-cover opacity-60"
+            />
 
             {/* Visual Focus Spotlight Box 1: Ceiling Cove (Active when Pin 1 is selected) */}
             <div

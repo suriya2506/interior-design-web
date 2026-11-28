@@ -71,9 +71,11 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
 
       {/* Main Image Banner Frame */}
       <div className="relative w-full h-80 sm:h-96 lg:h-[480px] bg-[#EAE6DE] border border-[#D9D5CB] rounded-xs flex items-center justify-center">
-        <span className="font-mono-tech text-xs text-[#74756E]">
-          [{project.title} &bull; Primary Architectural Photography Frame]
-        </span>
+        <img
+          src={project.coverImage}
+          alt={project.title}
+          className="w-full h-full object-cover rounded-xs"
+        />
       </div>
 
       {/* 3-Column Narrative: The Brief, The Approach, The Details */}

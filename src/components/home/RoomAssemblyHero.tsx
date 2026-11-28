@@ -210,117 +210,28 @@ export function RoomAssemblyHero() {
           onTouchEnd={handleTouchEnd}
           className="relative w-full h-80 sm:h-[440px] lg:h-[500px] bg-[#1F211D] rounded-xs border border-[#3E423B] overflow-hidden flex flex-col justify-between p-6 sm:p-10 shadow-elevated select-none"
         >
-          {/* Layer 1: Bare Concrete Grid Perspective (Active in all stages, fading in later stages) */}
-          <div
-            className={`absolute inset-0 transition-opacity duration-700 ease-editorial ${
-              activeStageIndex === 0 ? "opacity-100" : "opacity-30"
-            }`}
-          >
-            {/* Architectural Grid SVG Artwork */}
-            <svg
-              className="w-full h-full object-cover text-[#D9D5CB]/10"
-              xmlns="http://www.w3.org/2000/svg"
-              viewBox="0 0 1000 600"
-              preserveAspectRatio="none"
-            >
-              <defs>
-                <pattern id="concrete-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-                  <path d="M 40 0 L 0 0 0 40" fill="none" stroke="currentColor" strokeWidth="0.75" />
-                </pattern>
-              </defs>
-              <rect width="100%" height="100%" fill="url(#concrete-grid)" />
-              {/* Perspective Vanishing Lines */}
-              <line x1="0" y1="0" x2="480" y2="280" stroke="#80674F" strokeWidth="1" strokeDasharray="4 4" opacity="0.4" />
-              <line x1="1000" y1="0" x2="520" y2="280" stroke="#80674F" strokeWidth="1" strokeDasharray="4 4" opacity="0.4" />
-              <line x1="0" y1="600" x2="480" y2="340" stroke="#80674F" strokeWidth="1" strokeDasharray="4 4" opacity="0.5" />
-              <line x1="1000" y1="600" x2="520" y2="340" stroke="#80674F" strokeWidth="1" strokeDasharray="4 4" opacity="0.5" />
-            </svg>
-          </div>
-
-          {/* Layer 2: European Oak Timber Flooring Plane (Active in Stages 2+) */}
-          <div
-            className={`absolute bottom-0 left-0 right-0 h-[48%] transition-all duration-700 ease-editorial ${
-              activeStageIndex >= 1 ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
-            }`}
-            style={{
-              background:
-                "linear-gradient(to top, rgba(98, 78, 59, 0.95), rgba(128, 103, 79, 0.85), rgba(70, 55, 40, 0.4))",
-            }}
-          >
-            {/* Wood Plank Perspective Lines */}
-            <svg
-              className="w-full h-full"
-              xmlns="http://www.w3.org/2000/svg"
-              viewBox="0 0 1000 300"
-              preserveAspectRatio="none"
-            >
-              {[100, 220, 340, 460, 540, 660, 780, 900].map((x, i) => (
-                <line
-                  key={i}
-                  x1={x}
-                  y1="300"
-                  x2={500 + (x - 500) * 0.15}
-                  y2="0"
-                  stroke="#D7C6AE"
-                  strokeWidth="0.6"
-                  opacity="0.3"
-                />
-              ))}
-            </svg>
-          </div>
-
-          {/* Layer 3: Warm Limestone Plaster Walls (Active in Stages 3+) */}
-          <div
-            className={`absolute inset-0 transition-opacity duration-700 ease-editorial pointer-events-none ${
-              activeStageIndex >= 2 ? "opacity-100" : "opacity-0"
-            }`}
-          >
-            {/* Diffuse warm limestone ambient tone */}
+          {/* Stage Photography Layers (Crossfading based on activeStageIndex) */}
+          {[
+            { src: "/images/hero/stage-01-empty.jpg", alt: "Stage 01: Bare concrete structure and architectural shell" },
+            { src: "/images/hero/stage-02-floor.jpg", alt: "Stage 02: European oak timber flooring plane" },
+            { src: "/images/hero/stage-03-walls.jpg", alt: "Stage 03: Mineral limestone plaster walls" },
+            { src: "/images/hero/stage-04-ceiling.jpg", alt: "Stage 04: Recessed indirect 2700K ceiling coves" },
+            { src: "/images/hero/stage-05-furnished.jpg", alt: "Stage 05: Bespoke walnut joinery, linen upholstery and styling" },
+          ].map((stage, idx) => (
             <div
-              className="absolute inset-y-0 left-0 w-1/2 opacity-35"
-              style={{
-                background: "linear-gradient(to right, rgba(244, 241, 234, 0.35), transparent)",
-              }}
-            />
-            <div
-              className="absolute inset-y-0 right-0 w-1/2 opacity-35"
-              style={{
-                background: "linear-gradient(to left, rgba(244, 241, 234, 0.35), transparent)",
-              }}
-            />
-          </div>
-
-          {/* Layer 4: Recessed Indirect 2700K Ceiling Coves (Active in Stages 4+) */}
-          <div
-            className={`absolute top-0 left-0 right-0 h-[38%] transition-opacity duration-700 ease-editorial pointer-events-none ${
-              activeStageIndex >= 3 ? "opacity-100" : "opacity-0"
-            }`}
-            style={{
-              background:
-                "radial-gradient(ellipse at 50% 0%, rgba(215, 198, 174, 0.5) 0%, rgba(215, 198, 174, 0.15) 55%, transparent 80%)",
-            }}
-          >
-            {/* Indirect Linear Light Strip */}
-            <div className="absolute top-0 inset-x-12 h-1 bg-gradient-to-r from-transparent via-[#D7C6AE] to-transparent opacity-80 blur-[1px]"></div>
-          </div>
-
-          {/* Layer 5: Bespoke Furniture, Joinery & Styling (Active in Stage 5) */}
-          <div
-            className={`absolute inset-0 transition-all duration-700 ease-editorial pointer-events-none ${
-              activeStageIndex === 4 ? "opacity-100 scale-100" : "opacity-0 scale-98"
-            }`}
-          >
-            {/* Architectural Joinery & Artwork Silhouettes */}
-            <div className="absolute right-8 sm:right-16 top-16 bottom-20 w-32 sm:w-48 border-l border-white/20 bg-gradient-to-l from-black/50 to-transparent flex flex-col justify-center px-4 space-y-3">
-              <span className="font-mono-tech text-[10px] text-[#D7C6AE] uppercase tracking-wider block">
-                Bespoke Joinery Spine
-              </span>
-              <div className="h-0.5 w-12 bg-[#80674F]"></div>
-              <p className="text-[10px] text-white/70 font-mono-tech leading-tight">
-                Fluted walnut divider & concealed storage
-              </p>
+              key={stage.src}
+              className={`absolute inset-0 transition-opacity duration-700 ease-editorial ${
+                activeStageIndex === idx ? "opacity-100" : "opacity-0 pointer-events-none"
+              }`}
+            >
+              <img
+                src={stage.src}
+                alt={stage.alt}
+                className="w-full h-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-black/40" />
             </div>
-          </div>
+          ))}
 
           {/* Frame Top Meta Strip */}
           <div className="relative z-10 flex items-center justify-between text-white/80 text-xs font-mono-tech">
