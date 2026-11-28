@@ -57,7 +57,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
           </span>
           {project.isIllustrative && (
             <span className="bg-[#242722] text-[#F4F1EA] font-mono-tech text-[10px] uppercase tracking-wider px-2 py-0.5 rounded-xs">
-              Demo Project &bull; Illustrative Concept
+              Concept Design
             </span>
           )}
         </div>

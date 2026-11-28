@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useRef, useCallback } from "react";
 import Link from "next/link";
 import { ArrowDown, ChevronRight, Play, Pause, RotateCcw } from "lucide-react";
+import { siteConfig } from "@/config/site";
 
 interface HeroStage {
   id: number;
@@ -177,9 +178,26 @@ export function RoomAssemblyHero() {
             <h1 className="font-serif-editorial text-4xl sm:text-6xl lg:text-7xl font-medium tracking-tight text-[#292B27] leading-[1.06]">
               An empty room. A little possibility.
             </h1>
+            <p className="text-sm sm:text-base text-[#80674F] font-medium leading-relaxed">
+              Home interiors, modular kitchens and commercial interiors in {siteConfig.city}, Pondicherry and Cuddalore.
+            </p>
             <p className="text-base sm:text-lg text-[#52544F] max-w-2xl font-normal leading-relaxed">
               We approach interior architecture as a deliberate progression. Witness how raw volume transforms into a quiet sanctuary through five sequential layers of materiality.
             </p>
+            <div className="pt-2 flex flex-col sm:flex-row items-start gap-3">
+              <Link
+                href="/gallery"
+                className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3.5 bg-[#242722] text-[#F4F1EA] text-sm font-semibold rounded-xs hover:bg-[#292B27] transition-colors"
+              >
+                Explore Our Projects
+              </Link>
+              <Link
+                href="/contact"
+                className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3.5 bg-transparent border border-[#D9D5CB] text-[#292B27] text-sm font-medium rounded-xs hover:bg-[#FBFAF7] transition-colors"
+              >
+                Get a Free Consultation
+              </Link>
+            </div>
           </div>
 
           <div className="lg:col-span-4 flex lg:justify-end">

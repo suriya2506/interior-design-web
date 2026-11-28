@@ -72,7 +72,7 @@ export default function GalleryPage() {
                 />
                 {project.isIllustrative && (
                   <span className="absolute top-3 left-3 bg-[#242722] text-[#F4F1EA] font-mono-tech text-[10px] uppercase tracking-wider px-2 py-0.5 rounded-xs">
-                    Illustrative Concept
+                    Concept Design
                   </span>
                 )}
               </div>

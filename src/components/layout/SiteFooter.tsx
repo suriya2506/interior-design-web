@@ -26,7 +26,7 @@ export function SiteFooter() {
             </p>
             <div className="pt-2">
               <span className="inline-block font-mono-tech text-[10px] tracking-widest text-[#D7C6AE] uppercase bg-white/5 border border-white/10 px-2.5 py-1 rounded-xs">
-                Demo Studio Portfolio &bull; Original Concept
+                {siteConfig.brandName}
               </span>
             </div>
           </div>
@@ -129,11 +129,9 @@ export function SiteFooter() {
         {/* Bottom Bar: Copyright & Terms */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#989991]">
           <p>
-            &copy; {new Date().getFullYear()} {siteConfig.shortName} Interior Studio. All rights reserved.
+            &copy; {new Date().getFullYear()} {siteConfig.brandName}. All rights reserved.
           </p>
           <div className="flex items-center gap-6">
-            <span>Illustrative Portfolio Project</span>
-            <span className="w-1 h-1 rounded-full bg-[#989991]"></span>
             <span>WCAG 2.1 AA Compliant</span>
           </div>
         </div>

@@ -8,23 +8,33 @@ export interface FAQItem {
 
 export const homeFAQs: FAQItem[] = [
   {
-    id: "faq-location",
-    question: "Where is the studio located?",
-    answer: `Our design studio is based in ${siteConfig.city}. Because our principals and site architects are frequently on active project sites, all studio visits and material archive reviews should be arranged in advance through our consultation calendar.`,
-  },
-  {
     id: "faq-single-room",
     question: "Can I discuss a single room?",
-    answer: "Yes. While our primary focus is complete home and commercial interiors, we regularly undertake focused single-room scopes—such as bespoke modular kitchens, living room joinery transformations, or specialized lighting design—subject to studio scheduling.",
-  },
-  {
-    id: "faq-quotation",
-    question: "What should I share for an initial quotation?",
-    answer: "To prepare a meaningful preliminary estimate, we require your property location, a floor plan or approximate room dimensions, the specific scope of work (e.g. fixed joinery, ceilings, civil modifications), your target timeline, and any material or style preferences.",
+    answer: "Yes. You can discuss a single room, a modular kitchen or a specific interior requirement. We will confirm the scope and next steps after understanding your needs.",
   },
   {
     id: "faq-pricing-fixed",
-    question: "Are prices and completion dates fixed online?",
-    answer: "No online estimate is legally binding. Interior architecture costs vary significantly based on site substrate condition, plumbing/electrical runs, hardware specifications (e.g. Blum soft-close systems), and material choices (e.g. sintered stone vs. quartz). A fixed written quotation is issued only after site inspection and drawing sign-off.",
+    question: "Are prices and completion dates fixed?",
+    answer: "No. We confirm the final quote after a site visit and agreed scope. Timelines are planned with the material choices and project scope in mind.",
+  },
+  {
+    id: "faq-site-visit",
+    question: "How do I book a site visit?",
+    answer: "Contact us through the consultation form or phone to share your location and project requirements. We will arrange a suitable visit time after the initial discussion.",
+  },
+  {
+    id: "faq-service-areas",
+    question: "What areas do you serve?",
+    answer: `We serve ${siteConfig.city}, Pondicherry and Cuddalore, subject to project scope and travel requirements.`,
+  },
+  {
+    id: "faq-project-duration",
+    question: "How long does a typical home project take?",
+    answer: "The duration depends on the size of the home, design scope and material lead times. We provide a practical schedule after reviewing the site and final requirements.",
+  },
+  {
+    id: "faq-payment",
+    question: "What is the payment process?",
+    answer: "Payments are linked to clearly agreed stages, such as design approval, procurement and execution milestones. We explain the payment schedule before work begins.",
   },
 ];
