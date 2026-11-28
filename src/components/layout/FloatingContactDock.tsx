@@ -52,10 +52,10 @@ export function FloatingContactDock() {
             <button
               type="button"
               onClick={() => setIsExpanded(false)}
-              className="p-1 text-[#D9D5CB] hover:text-white rounded-xs focus:outline-none focus:ring-1 focus:ring-white"
+              className="p-2.5 sm:p-1 text-[#D9D5CB] hover:text-white rounded-xs focus:outline-none focus:ring-1 focus:ring-white"
               aria-label="Minimize contact dock"
             >
-              <X className="w-4 h-4" />
+              <X className="w-6 h-6 sm:w-4 sm:h-4" />
             </button>
           </div>
 

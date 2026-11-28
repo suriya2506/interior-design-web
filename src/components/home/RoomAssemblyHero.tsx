@@ -226,7 +226,7 @@ export function RoomAssemblyHero() {
           ref={containerRef}
           onTouchStart={handleTouchStart}
           onTouchEnd={handleTouchEnd}
-          className="relative w-full h-80 sm:h-[440px] lg:h-[500px] bg-[#1F211D] rounded-xs border border-[#3E423B] overflow-hidden flex flex-col justify-between p-6 sm:p-10 shadow-elevated select-none"
+          className="relative w-full h-[420px] sm:h-[440px] lg:h-[500px] bg-[#1F211D] rounded-xs border border-[#3E423B] overflow-hidden flex flex-col justify-between p-6 sm:p-10 shadow-elevated select-none"
         >
           {/* Stage Photography Layers (Crossfading based on activeStageIndex) */}
           {[

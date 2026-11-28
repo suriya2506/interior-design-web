@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { roomHotspotsData, RoomHotspot } from "@/data/hotspots";
 import { ArrowUpRight, Sparkles, Check, ChevronLeft, ChevronRight } from "lucide-react";
 
@@ -58,54 +59,29 @@ export function DetailExplorer() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           
           {/* Left Canvas with Interactive Hotspot Pins & Visual Highlighting */}
-          <div className="lg:col-span-8 relative w-full h-80 sm:h-[440px] lg:h-[480px] bg-[#1F211D] rounded-xs border border-[#3E423B] overflow-hidden shadow-card">
-            
-            {/* Background Texture & Architectural Gradient */}
-            <div className="absolute inset-0 bg-gradient-to-tr from-[#292B27]/80 via-[#80674F]/20 to-transparent"></div>
+          <div className="lg:col-span-8 relative w-full aspect-[16/10] bg-[#1F211D] rounded-xs border border-[#3E423B] overflow-hidden shadow-card">
             
             {/* Architectural Interior Canvas Photography */}
-            <img
-              src="/images/projects/light-wells-1.jpg"
-              alt="Architectural room interior perspective"
-              className="absolute inset-0 w-full h-full object-cover opacity-60"
+            <Image
+              src="/images/hotspots/living-room-hotspots.webp"
+              alt="Warm modern living room with ceiling cove lighting, a wood and glass partition, and a built-in storage wall."
+              fill
+              sizes="(max-width: 1023px) 100vw, 66vw"
+              className="object-cover"
             />
 
-            {/* Visual Focus Spotlight Box 1: Ceiling Cove (Active when Pin 1 is selected) */}
+            {/* Selected hotspot highlight */}
             <div
-              className={`absolute top-[12%] left-[18%] w-[64%] h-[28%] rounded-xs border transition-all duration-500 pointer-events-none ${
-                selectedHotspotId === 1
-                  ? "border-[#D7C6AE] bg-[#D7C6AE]/15 shadow-[0_0_30px_rgba(215,198,174,0.3)] opacity-100"
-                  : "border-transparent opacity-0"
-              }`}
+              className="absolute rounded-xs border border-[#D7C6AE] bg-[#D7C6AE]/15 shadow-[0_0_30px_rgba(215,198,174,0.3)] pointer-events-none"
+              style={{
+                left: `${activeHotspot.highlight.x}%`,
+                top: `${activeHotspot.highlight.y}%`,
+                width: `${activeHotspot.highlight.width}%`,
+                height: `${activeHotspot.highlight.height}%`,
+              }}
             >
-              <span className="absolute -top-3 left-4 bg-[#242722] text-[#D7C6AE] font-mono-tech text-[9px] uppercase px-1.5 py-0.5 border border-[#D7C6AE]/40">
-                Zone: Layered Indirect Lighting & Coves
-              </span>
-            </div>
-
-            {/* Visual Focus Spotlight Box 2: Glass Partition (Active when Pin 2 is selected) */}
-            <div
-              className={`absolute top-[28%] right-[16%] w-[32%] h-[60%] rounded-xs border transition-all duration-500 pointer-events-none ${
-                selectedHotspotId === 2
-                  ? "border-[#D7C6AE] bg-[#80674F]/20 shadow-[0_0_30px_rgba(128,103,79,0.3)] opacity-100"
-                  : "border-transparent opacity-0"
-              }`}
-            >
-              <span className="absolute -top-3 right-4 bg-[#242722] text-[#D7C6AE] font-mono-tech text-[9px] uppercase px-1.5 py-0.5 border border-[#D7C6AE]/40">
-                Zone: Fluted Acoustic Glass Screen
-              </span>
-            </div>
-
-            {/* Visual Focus Spotlight Box 3: Concealed Storage (Active when Pin 3 is selected) */}
-            <div
-              className={`absolute bottom-[10%] left-[10%] w-[36%] h-[48%] rounded-xs border transition-all duration-500 pointer-events-none ${
-                selectedHotspotId === 3
-                  ? "border-[#D7C6AE] bg-[#FBFAF7]/15 shadow-[0_0_30px_rgba(251,250,247,0.3)] opacity-100"
-                  : "border-transparent opacity-0"
-              }`}
-            >
-              <span className="absolute -top-3 left-4 bg-[#242722] text-[#D7C6AE] font-mono-tech text-[9px] uppercase px-1.5 py-0.5 border border-[#D7C6AE]/40">
-                Zone: Concealed Joinery Spine
+              <span className="absolute top-2 left-2 bg-[#242722] text-[#D7C6AE] font-mono-tech text-[9px] px-1.5 py-0.5 border border-[#D7C6AE]/40">
+                {activeHotspot.highlightLabel}
               </span>
             </div>
 
@@ -118,21 +94,14 @@ export function DetailExplorer() {
                   key={hotspot.id}
                   type="button"
                   onClick={() => setSelectedHotspotId(hotspot.id)}
-                  style={{ top: `${hotspot.top}%`, left: `${hotspot.left}%` }}
-                  className="absolute -translate-x-1/2 -translate-y-1/2 group cursor-pointer focus:outline-none z-20"
+                  style={{ top: `${hotspot.pinY}%`, left: `${hotspot.pinX}%` }}
+                  className="absolute z-20 flex h-11 w-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center group cursor-pointer focus:outline-none"
                   aria-label={`Hotspot ${hotspot.label}: ${hotspot.title}`}
                   aria-pressed={isSelected}
                 >
-                  {/* Pulse ring for ambient attention */}
-                  <span
-                    className={`absolute -inset-2.5 rounded-full bg-[#D7C6AE]/50 transition-opacity ${
-                      isSelected ? "opacity-100 animate-ping" : "opacity-0 group-hover:opacity-75"
-                    }`}
-                  />
-
                   {/* Pin Circle */}
                   <span
-                    className={`relative flex items-center justify-center w-8 h-8 rounded-full font-mono-tech text-xs font-bold shadow-md transition-all duration-200 border-2 ${
+                    className={`relative flex h-8 w-8 items-center justify-center rounded-full border-2 font-mono-tech text-xs font-bold shadow-md transition-all duration-200 ${
                       isSelected
                         ? "bg-[#242722] text-[#F4F1EA] border-white scale-110 ring-2 ring-[#D7C6AE]"
                         : "bg-[#FBFAF7] text-[#292B27] border-[#80674F] hover:bg-[#F4F1EA]"
@@ -193,7 +162,7 @@ export function DetailExplorer() {
                       key={h.id}
                       type="button"
                       onClick={() => setSelectedHotspotId(h.id)}
-                      className={`py-2 px-2 text-xs font-mono-tech rounded-xs text-center border transition-all ${
+                      className={`min-h-11 px-2 text-xs font-mono-tech rounded-xs text-center border transition-all ${
                         selectedHotspotId === h.id
                           ? "bg-[#242722] text-[#F4F1EA] border-[#242722] font-semibold shadow-sm"
                           : "bg-[#FBFAF7] text-[#74756E] border-[#D9D5CB] hover:bg-[#F2EFE8]"

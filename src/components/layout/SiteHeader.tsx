@@ -87,7 +87,7 @@ export function SiteHeader() {
             <button
               type="button"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="lg:hidden p-2 text-[#292B27] hover:bg-[#292B27]/5 rounded-xs transition-colors focus:outline-none focus:ring-2 focus:ring-[#292B27]"
+              className="lg:hidden p-2.5 text-[#292B27] hover:bg-[#292B27]/5 rounded-xs transition-colors focus:outline-none focus:ring-2 focus:ring-[#292B27]"
               aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"}
               aria-expanded={isMobileMenuOpen}
             >

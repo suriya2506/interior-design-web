@@ -1,6 +1,7 @@
 import { siteConfig } from "@/config/site";
-import { ArrowUpRight, Phone, Mail, MapPin, Clock, MessageSquare, Info } from "lucide-react";
+import { Phone, Mail, MapPin, Clock, Info } from "lucide-react";
 import type { Metadata } from "next";
+import { ProjectBriefBuilder } from "@/components/home/ProjectBriefBuilder";
 
 export const metadata: Metadata = {
   title: "Contact & Project Brief",
@@ -80,34 +81,9 @@ export default function ContactPage() {
           </div>
         </div>
 
-        {/* Project Brief Builder Placeholder Frame */}
-        <div id="brief" className="lg:col-span-7 bg-[#FBFAF7] border border-[#D9D5CB] p-8 sm:p-10 rounded-xs shadow-subtle space-y-6">
-          <div className="space-y-2 border-b border-[#EAE6DE] pb-4">
-            <span className="font-mono-tech text-xs uppercase tracking-wider text-[#80674F] font-semibold">
-              Project Brief Builder &bull; Stage 1 Shell
-            </span>
-            <h3 className="font-serif-editorial text-2xl text-[#292B27]">
-              Tell Us About Your Space
-            </h3>
-            <p className="text-xs text-[#74756E]">
-              Interactive brief configurator with room selection, budget tiers, and WhatsApp draft generation is scaffolded and will be wired with full interactive state in Stage 3.
-            </p>
-          </div>
-
-          <div className="p-6 bg-[#F4F1EA] border border-[#D9D5CB] rounded-xs space-y-4 text-xs text-[#52544F]">
-            <div className="font-medium text-[#292B27] flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-[#3E6B48]"></span>
-              <span>Supported Configurator Parameters:</span>
-            </div>
-            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-[11px] font-mono-tech text-[#74756E]">
-              <li>&bull; Property Type (Single Select)</li>
-              <li>&bull; Rooms/Scope (Multi-Select)</li>
-              <li>&bull; Budget Range (₹3L – ₹12L+)</li>
-              <li>&bull; Timeline (1 mo – Flexible)</li>
-              <li>&bull; Moodboard Style Inherited</li>
-              <li>&bull; Safe URL-Encoded WhatsApp Output</li>
-            </ul>
-          </div>
+        {/* Project Brief Builder */}
+        <div id="brief" className="lg:col-span-7 bg-[#FBFAF7] border border-[#D9D5CB] rounded-xs shadow-subtle overflow-hidden">
+          <ProjectBriefBuilder />
         </div>
 
       </div>
